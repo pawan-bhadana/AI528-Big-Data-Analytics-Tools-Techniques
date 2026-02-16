@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Spark / Hadoop output
+*_SUCCESS
+*.crc
+
+# Parquet / Data output
+*.parquet
+
+# CSV if generated
+*.csv
+
+# Logs
+*.log
+
+# Zip files
+*.zip
+
+# VSCode
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
