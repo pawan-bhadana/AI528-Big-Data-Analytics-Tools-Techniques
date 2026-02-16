@@ -1,0 +1,11 @@
+LAB DOUBTS
+1. docker run -p 8081:80 my-docker-demo and docker run -d -p 8080:80 nginx are mapping to same docker port, I didn't get how is it connected and role of nginx
+2.# Default command
+CMD ["bash"]
+● WORKDIR /app sets the container’s working directory.
+● The container starts in bash by default.
+
+what this means.
+
+3. all those images are stored where?? folder of DOcker??
+
